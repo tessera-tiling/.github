@@ -26,22 +26,20 @@ Tessera watches the windows in your session and tells your window manager where 
 
 - **Website:** [tesseratiling.app](https://tesseratiling.app/)
 - **Packages & Downloads:** [pkg.tesseratiling.app](https://pkg.tesseratiling.app/)
-- **Documentation:** [Tessera Wiki](https://github.com/tessera-tiling/tessera-tiling/wiki)
+- **Documentation:** [tesseratiling.app](https://tesseratiling.app/)
 
 ## Repositories
 
 | Repository | Purpose |
 | --- | --- |
-| [tessera-tiling](https://github.com/tessera-tiling/tessera-tiling) | Core Rust application, desktop backends, UI plugins, and CLI |
+| [tessera-tiling](https://github.com/tessera-tiling/tessera-tiling) | Public releases, issues and downloads (no source) |
 | [homepage](https://github.com/tessera-tiling/homepage) | Astro source for `tesseratiling.app` |
 | [pkg-tessera-tiling](https://github.com/tessera-tiling/pkg-tessera-tiling) | APT/RPM package repository and download portal (`pkg.tesseratiling.app`) |
 | [homebrew-tessera-tiling](https://github.com/tessera-tiling/homebrew-tessera-tiling) | Homebrew tap (`Casks/tessera.rb`) for macOS |
 | [aur-tessera-tiling](https://github.com/tessera-tiling/aur-tessera-tiling) | Arch Linux AUR package (`PKGBUILD` and `.SRCINFO`) |
-| [tessera-tiling.wiki](https://github.com/tessera-tiling/tessera-tiling/wiki) | User guides, architecture docs, and platform troubleshooting |
 
 ## Contributing & Security
 
-- Read [CONTRIBUTING.md](https://github.com/tessera-tiling/tessera-tiling/blob/main/CONTRIBUTING.md) before opening a pull request.
 - Report bugs or request features on the [issue tracker](https://github.com/tessera-tiling/tessera-tiling/issues).
-- Report security vulnerabilities following [SECURITY.md](https://github.com/tessera-tiling/tessera-tiling/blob/main/SECURITY.md).
+- Report security vulnerabilities by writing to contact@tesseratiling.app, not in a public issue.
 - Licensed under the [MIT License](https://github.com/tessera-tiling/tessera-tiling/blob/main/LICENSE).
