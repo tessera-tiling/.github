@@ -22,6 +22,10 @@ Tessera watches the windows in your session and tells your window manager where 
 | **macOS** | In active development | AppKit |
 | **Windows** | In active development | WinUI 3 |
 
+## Download
+
+Tessera is in **alpha**. The first release, [0.1.0-alpha.1](https://github.com/tessera-tiling/tessera-tiling/releases/tag/0.1.0-alpha.1), ships `.deb`, `.rpm`, AppImage, Flatpak and portable `tar.gz` for Linux (x86_64, aarch64), a universal `.dmg` and `.zip` for macOS, and `.msi` and `.zip` for Windows (x64, arm64). Release notes are in the [changelog](https://github.com/tessera-tiling/tessera-tiling/blob/main/CHANGELOG.md).
+
 ## Links
 
 - **Website:** [tesseratiling.app](https://tesseratiling.app/)
@@ -32,7 +36,7 @@ Tessera watches the windows in your session and tells your window manager where 
 
 | Repository | Purpose |
 | --- | --- |
-| [tessera-tiling](https://github.com/tessera-tiling/tessera-tiling) | Public releases, issues and downloads (no source) |
+| [tessera-tiling](https://github.com/tessera-tiling/tessera-tiling) | Public releases, changelog, issues and downloads (the source is private) |
 | [homepage](https://github.com/tessera-tiling/homepage) | Astro source for `tesseratiling.app` |
 | [pkg-tessera-tiling](https://github.com/tessera-tiling/pkg-tessera-tiling) | APT/RPM package repository and download portal (`pkg.tesseratiling.app`) |
 | [homebrew-tessera-tiling](https://github.com/tessera-tiling/homebrew-tessera-tiling) | Homebrew tap (`Casks/tessera.rb`) for macOS |
@@ -42,4 +46,4 @@ Tessera watches the windows in your session and tells your window manager where 
 
 - Report bugs or request features on the [issue tracker](https://github.com/tessera-tiling/tessera-tiling/issues).
 - Report security vulnerabilities by writing to contact@tesseratiling.app, not in a public issue.
-- Licensed under the [MIT License](https://github.com/tessera-tiling/tessera-tiling/blob/main/LICENSE).
+- Tessera is free to use under the [Tessera End User License Agreement](https://github.com/tessera-tiling/tessera-tiling/blob/main/LICENSE). It is not open source.
